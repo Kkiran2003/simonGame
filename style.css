@@ -1,0 +1,39 @@
+.center{
+   text-align: center;
+   margin: 0;
+   padding : 0;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 150px 150px;
+    grid-template-rows: 150px 150px;
+    margin: 20px auto;
+    width:300px;
+    gap: 15px;
+}
+.pad{
+    margin: 15px;
+}
+.btn{
+    border: 5px solid black;
+    border-radius: 10%;
+}
+.red{
+    background-color: rgb(213, 49, 49);
+}
+.green{
+    background-color: rgb(69, 144, 59);
+}
+.yellow{
+    background-color: rgb(190, 206, 100);
+}
+.blue{
+    background-color: rgb(81, 89, 202);
+}
+.white{
+    background-color: #fff;
+}
+.grey{
+    background-color: #d5c8c8;
+}
