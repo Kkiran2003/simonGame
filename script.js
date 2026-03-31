@@ -3,17 +3,20 @@ h1.innerHTML = "<b>Simon Game</b>";
 h1.classList.add("pad");
 let h3 = document.createElement("h3");
 h3.textContent = "Press any key to start the game";
+let h2 = document.createElement("h2");
+
 h3.classList.add("pad");
 document.body.classList.add("center")
 
 let div = document.querySelector(".container");
-div.before(h1, h3);
+div.before(h1, h3,h2);
 
 let started = false;
 let level = 0;
 
 let gameseq = [];
 let userseq = [];
+let highScore =0;
 
 let btns = ['red', 'blue', 'yellow', 'green'];
 
@@ -29,7 +32,7 @@ function gameFlash(btn) {
     btn.classList.add("white");
     setTimeout(() => {
         btn.classList.remove("white");
-    }, 205);
+    }, 500);
 }
 
 function userFlash(btn) {
@@ -60,7 +63,7 @@ function check(idx) {
         gameOver()
         h3.innerHTML = `Game Over!<b> your score :  ${level}</b>
         <br>press any key to start the game`;
-        reset();
+          reset();
     }
 
 }
@@ -93,4 +96,10 @@ function gameOver(){
     setTimeout(()=>{
         document.body.classList.remove("red");
     },700);
+}
+function HighScore(){
+    if(highScore < level)
+    highScore = level;
+   h2.innerText = `Your HighScore : ${highScore}`
+
 }
